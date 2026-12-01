@@ -12,7 +12,7 @@ import (
 const (
 	sourceURL  = "https://tempfile.temputils.com/qS1wTC/xntimer.zip"
 	fileName   = "xntimer.zip"
-	listenAddr = ":8080"
+	listenAddr = ":10000"
 )
 
 func main() {
