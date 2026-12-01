@@ -51,6 +51,10 @@ func main() {
 			return
 		}
 
+w.Header().Set(
+    "Strict-Transport-Security",
+    "max-age=31536000",
+)
 		w.Header().Set("Content-Type", "application/zip")
 		w.Header().Set("Content-Disposition", `attachment; filename="`+fileName+`"`)
 		w.Header().Set("Cache-Control", "no-store")
